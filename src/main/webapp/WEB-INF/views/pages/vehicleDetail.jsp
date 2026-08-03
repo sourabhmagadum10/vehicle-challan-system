@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
 <title>Vehicle Details</title>
@@ -50,4 +51,27 @@
 
 </div>
 </body>
+=======
+<html>
+<head>
+
+    <h1>Vehicle Detail<h1>
+</head>
+<body>
+    <label>ID</label>
+    <input type="number">
+    <br>
+    <label>Vehicle Number</label>
+    <input type="number"
+    <br>
+    <label>Owner First Name</label>
+    <input type ="text">
+    <br>
+    <label>Owner Last Name</label>
+    <input type="text">
+    <br>
+
+</body>
+
+>>>>>>> 61d4a3dee215ec735ec73dd644302d6d64bec655
 </html>
