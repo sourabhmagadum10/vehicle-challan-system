@@ -7,6 +7,8 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
 import org.springframework.stereotype.Service;
 
+import java.util.List;
+
 @Component
 public class VehicleServiceImpl implements VehicleService {
 
@@ -16,5 +18,14 @@ public class VehicleServiceImpl implements VehicleService {
     @Override
     public Vehicle save(Vehicle vehicle) {
         return vehicleRepository.save(vehicle);
+    }
+
+    public Vehicle getVehicleById(Long vehicleId){
+        return vehicleRepository.findById(vehicleId).get();
+
+    }
+
+    public List<Vehicle> getAllVehicle(){
+        return vehicleRepository.findAll();
     }
 }
