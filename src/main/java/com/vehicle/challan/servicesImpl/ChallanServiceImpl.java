@@ -17,12 +17,12 @@ public class ChallanServiceImpl implements ChallanService {
     @Autowired
     private VehicleRepository vehicleRepository;
 
-    
+    @Override
     public Challan save(Challan challan){
         return challanRepository.save(challan);
     }
 
-    
+    @Override
     public Vehicle getAllChallanByVehicleId(Long vehicleId) {
         return vehicleRepository.findById(vehicleId).get();
     }

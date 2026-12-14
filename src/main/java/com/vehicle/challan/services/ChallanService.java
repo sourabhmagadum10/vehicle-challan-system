@@ -6,5 +6,5 @@ import org.springframework.stereotype.Service;
 public interface ChallanService {
 	Challan save(Challan challan);
 	
-	Vehicle getAllChallanByVehicleId(Long vehicleId)
+	Vehicle getAllChallanByVehicleId(Long vehicleId);
 }
