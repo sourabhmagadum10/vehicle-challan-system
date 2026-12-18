@@ -1,9 +1,12 @@
 package com.vehicle.challan.repository;
 
-import com.vehicle.challan.entity.Challan;
-import org.springframework.data.jpa.repository.JpaRepository;
-import org.springframework.stereotype.Repository;
+import org.springframework.stereotype.Component;
 
-@Repository
-public interface ChallanRepository extends JpaRepository<Challan, Long> {
+import com.vehicle.challan.entity.Challan;
+
+@Component
+public interface ChallanRepository {
+	
+	Challan updateChallan(Challan challan);
+
 }
