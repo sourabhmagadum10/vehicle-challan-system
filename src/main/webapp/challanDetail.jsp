@@ -12,7 +12,7 @@
 	<script type="text/javascript" >
 
 	function openWin(){
-		myWin = window.open("http://localhost:8080/challan/challanDetail.jsp");
+		myWin = window.open("/challanDetail.jsp");
 		}
 
 
@@ -134,7 +134,7 @@
 
 		<!--<button  onclick = "update()" class = "button" style = "height:42px;width:75px">Update</button>-->
 
-		<a href="http://localhost:8080/challan/dashboard.jsp">
+		<a href="/dashboard.jsp">
 	 	<button  onClick = "closeWin()"  class = "button" style = "height:42px;width:75px">Close</button>
 		</a>
 

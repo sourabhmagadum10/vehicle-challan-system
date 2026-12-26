@@ -46,7 +46,7 @@
 		// }
 
 		function openWin() {
-			myWin = window.open("/challan/registration.jsp");
+			myWin = window.open("/registration.jsp");
 		}
 
 
@@ -72,7 +72,7 @@
 					success: function (data) {
 						if (data != null && data.id != "" /* && data.ownerFirstName !="" && data.ownerLastName !== "" && data.ownerPhoneNumber !="" && data.userLoginId !="" && data.userLoginPassword !="" */){
 							alert("User registration successfully done");
-							window.location.href = "/challan/registrationSuccess.jsp";
+							window.location.href = "/registrationSuccess.jsp";
 
 						}else
 							alert("Fill the empty field");

@@ -40,11 +40,11 @@ background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(221,247,152,1) 35%, r
 
 
                   <div class="col-sm-4">
-                    <a href=http://localhost:8080/challan/vehicleDetail.jsp  ><button class="button">Register Vehicle</button> </a>  
+                    <a href=/vehicleDetail.jsp  ><button class="button">Register Vehicle</button> </a>  
                   </div>
 
                   <div class="col-sm-4">
-                    <a href=http://localhost:8080/challan/searchVehicle.jsp  ><button class="button">Challan Detail</button> </a>
+                    <a href=/searchVehicle.jsp  ><button class="button">Challan Detail</button> </a>
                   </div>
 
                   <!--<div class="col-sm-4">
@@ -52,7 +52,7 @@ background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(221,247,152,1) 35%, r
                   </div>-->
 
                   <div class="col-sm-4">
-                    <a href=http://localhost:8080/challan/login.jsp ><button class="button" >Log Out</button> </a>
+                    <a href=/login.jsp ><button class="button" >Log Out</button> </a>
                   </div>
                 </div>
               </div>

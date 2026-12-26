@@ -39,7 +39,7 @@
         }
 
         function addChallan() {
-            window.location.href = "http://localhost:8080/challan/challanDetail.jsp" + "?vNumber=" + document.getElementById('search').value;
+            window.location.href = "/challanDetail.jsp" + "?vNumber=" + document.getElementById('search').value;
         }
 
         function acceptChallan(challanId){
