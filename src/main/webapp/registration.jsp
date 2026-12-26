@@ -46,7 +46,7 @@
 		// }
 
 		function openWin() {
-			myWin = window.open("http://localhost:8080/challan/registration.jsp");
+			myWin = window.open("/challan/registration.jsp");
 		}
 
 
@@ -72,7 +72,7 @@
 					success: function (data) {
 						if (data != null && data.id != "" /* && data.ownerFirstName !="" && data.ownerLastName !== "" && data.ownerPhoneNumber !="" && data.userLoginId !="" && data.userLoginPassword !="" */){
 							alert("User registration successfully done");
-							window.location.href = "http://localhost:8080/challan/registrationSuccess.jsp";
+							window.location.href = "/challan/registrationSuccess.jsp";
 
 						}else
 							alert("Fill the empty field");
@@ -99,24 +99,6 @@
 		}
 
 	</script>
-	<!-- <style>
-	.button {
-  		background-color: rgb(184, 15, 77)22, 148;
-  		border: none;
-  		color: rgb(174, 47, 47);
-  		text-align: center;
-  		text-decoration: none;
-  		display: inline-block;
-  		font-size: 16px;
-	}
-	.bImage {
-		background-image: url("https://images.pexels.com/photos/129731/pexels-photo-129731.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1");
-		height: 100%;
-		background-repeat: no-repeat;
-		background-position: center;
-		background-size: cover;
-		}
-</style> -->
 
 
 </head>

@@ -57,25 +57,25 @@ public class ChallanServiceImpl implements ChallanService {
 	@Override
 	public void generatePdf(String id) {
 		Challan challan = (Challan) challanRepositoryJPA.findAll();
-		Document document = new Document();
-		try  {   
-			PdfWriter writer = PdfWriter.getInstance(document, new FileOutputStream("C:\\PdfGenrater"));  
-			System.out.println("PDF created.");
-			document.open();
-			document.add(new Paragraph("World Champion"));  
-			
-			
-			
-			document.close();  
-			writer.close();  
-			}   
-			catch (DocumentException e)  {  
-				e.printStackTrace();  
-			}  
-		
-			catch (FileNotFoundException e)  {  
-			e.printStackTrace();  
-			}  
+//		Document document = new Document();
+//		try  {   
+//			PdfWriter writer = PdfWriter.getInstance(document, new FileOutputStream("C:\\PdfGenrater"));  
+//			System.out.println("PDF created.");
+//			document.open();
+//			document.add(new Paragraph("World Champion"));  
+//			
+//			
+//			
+//			document.close();  
+//			writer.close();  
+//			}   
+//			catch (DocumentException e)  {  
+//				e.printStackTrace();  
+//			}  
+//		
+//			catch (FileNotFoundException e)  {  
+//			e.printStackTrace();  
+//			}  
 			
 		
 	}
