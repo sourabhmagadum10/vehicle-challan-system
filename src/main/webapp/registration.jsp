@@ -64,7 +64,7 @@
 			if (flag == 0)
 				$.ajax({
 					type: 'POST',
-					url: '/challan/user/registerUser',
+					url: '/user/registerUser',
 					data: JSON.stringify(user),
 					cache: false,
 					contentType: "application/json",
