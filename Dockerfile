@@ -7,7 +7,9 @@ WORKDIR /app
 COPY pom.xml .
 COPY src ./src
 
-RUN mvn clean package -DskipTests
+RUN mvn -B -U \
+    -Dmaven.wagon.http.retryHandler.count=5 \
+    clean package -DskipTests
 
 # Stage 2: Deploy WAR on Tomcat
 FROM tomcat:10.1-jdk17-temurin
