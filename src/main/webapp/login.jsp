@@ -19,7 +19,7 @@
 				crossDomain: false,
 				success: function (data) {
 					if (data)
-						window.location.href = "http://localhost:8080/challan/dashboard.jsp";
+						window.location.href = "/challan/dashboard.jsp";
 					else
 						alert("Invalid login id or password.");
 				},
