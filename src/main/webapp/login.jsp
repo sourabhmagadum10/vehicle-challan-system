@@ -19,7 +19,7 @@
 				crossDomain: false,
 				success: function (data) {
 					if (data)
-						window.location.href = "/challan/dashboard.jsp";
+						window.location.href = "http://localhost:8080/challan/dashboard.jsp";
 					else
 						alert("Invalid login id or password.");
 				},
@@ -85,7 +85,7 @@
 
 			<button  value="Login" onClick="userLogin()" style="height:43px;width:75px" class="btn btn-info">Login</button>
 			&nbsp;
-			<a href="/challan/registration.jsp" class="link-success" target="_blank">New Registration</a>
+			<a href="http://localhost:8080/challan/registration.jsp" class="link-success" target="_blank">New Registration</a>
 		</form>
 	</div>
 	<!-- <footer>
